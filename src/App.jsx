@@ -40,7 +40,7 @@ const PROFILE = {
     description:
       "A modern, user-focused web platform built with responsive layouts, clean UI/UX, and seamless product discovery flows.",
     tech: ["React", "JavaScript (ES6+)", "CSS3", "Vite", "Responsive UI"],
-    githubUrl: "https://github.com/augustinesupritha715-ux", // Update with GLAMZI repo URL
+    githubUrl: "https://github.com/augustinesupritha715-ux/Glamzi-Final",
     liveUrl: "#", // Update with GLAMZI live URL when deployed
   },
   skills: [
@@ -53,11 +53,11 @@ const PROFILE = {
   ],
   contact: {
     email: "augustinesupritha715@gmail.com",
-    phone: "+91 00000 00000", // Replace with your phone number
-    whatsapp: "https://wa.me/910000000000", // Replace with your WhatsApp link
+    phone: "+91 63626 13838",
+    whatsapp: "https://wa.me/918867360149",
     github: "https://github.com/augustinesupritha715-ux",
-    linkedin: "#", // Replace with your LinkedIn profile URL
-    resumeUrl: "#", // Place resume.pdf inside /public and set "/resume.pdf"
+    linkedin: "https://www.linkedin.com", // LinkedIn email: augustinesupritha714@gmail.com — replace with your linkedin.com/in/... profile URL
+    resumeUrl: "/resume.pdf", // Place resume.pdf inside /public
   },
 };
 
